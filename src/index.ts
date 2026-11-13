@@ -4,6 +4,7 @@ import { configureTourMapEditor } from './extensions/tour-map-editor';
 import { configureTourGeneralFields } from './extensions/tour-general-fields';
 import { configurePageEditorLayout } from './extensions/page-editor-layout';
 import { registerTourRouteProtection } from './extensions/tour-route-protection';
+import { validateUploadConfiguration } from './extensions/upload-configuration';
 
 export default {
   /**
@@ -11,6 +12,7 @@ export default {
    * your application is initialized.
    */
   register({ strapi }) {
+    validateUploadConfiguration(strapi);
     registerTourRouteProtection(strapi);
     registerTableValidation();
     strapi.customFields.register({name:'tour-route-plan',type:'json',inputSize:{default:12,isResizable:false}});
