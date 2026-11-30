@@ -108,6 +108,15 @@
         }
       }
     },
+    "whyChooseTour": {
+      "type": "text",
+      "maxLength": 600,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
     "content": {
       "type": "blocks",
       "pluginOptions": {
