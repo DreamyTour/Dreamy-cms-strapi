@@ -934,7 +934,9 @@ export interface ApiTourTour extends Struct.CollectionTypeSchema {
           localized: true;
         };
       }>;
-    cardBadge: Schema.Attribute.Enumeration<['best_seller', 'promocion']> &
+    cardBadge: Schema.Attribute.Enumeration<
+      ['best_seller', 'promocion', 'nuevo']
+    > &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true;
